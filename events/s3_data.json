@@ -1,0 +1,38 @@
+{
+  "Records": [
+    {
+      "eventVersion": "2.1",
+      "eventSource": "aws:s3",
+      "awsRegion": "us-east-1",
+      "eventTime": "2026-01-13T09:40:35.764Z",
+      "eventName": "ObjectCreated:Put",
+      "userIdentity": {
+        "principalId": "A2F2U21XIHMEXP"
+      },
+      "requestParameters": {
+        "sourceIPAddress": "205.254.166.197"
+      },
+      "responseElements": {
+        "x-amz-request-id": "850FVKYQCW7E22KY",
+        "x-amz-id-2": "Er+jUAppBDY1dYe2aWgWGoR6wtbUwXeMQLozJUhcd7xjPtG1wP2LVxd+A5FiZmEwonT8uD6tPY95OJdU7fJtHUwteTaCaf6L"
+      },
+      "s3": {
+        "s3SchemaVersion": "1.0",
+        "configurationId": "779f0ea6-25d5-409a-907b-1fa70a18c279",
+        "bucket": {
+          "name": "mohan2026etltempo",
+          "ownerIdentity": {
+            "principalId": "A2F2U21XIHMEXP"
+          },
+          "arn": "arn:aws:s3:::mohan2026etltempo"
+        },
+        "object": {
+          "key": "source/Employee+Sample+Data+1.csv",
+          "size": 148604,
+          "eTag": "775de418f1622f96110dce718ce93666",
+          "sequencer": "0069661313B8A145F4"
+        }
+      }
+    }
+  ]
+}
